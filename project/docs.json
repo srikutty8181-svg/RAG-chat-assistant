@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Reset Password",
+    "content": "Users can reset their password by navigating to Settings > Security > Reset Password. Enter your registered email address and click 'Send Reset Link'. You will receive an email within 2-3 minutes. Click the link in the email and enter a new password. The link expires after 30 minutes. If you did not receive the email, check your spam folder or contact support."
+  },
+  {
+    "title": "Account Registration",
+    "content": "To create a new account, visit the Sign Up page and provide your full name, a valid email address, and a secure password. Passwords must be at least 8 characters long and include at least one uppercase letter, one number, and one special character. After submitting the form, you will receive a verification email. Click the link to activate your account. Unverified accounts are deleted after 7 days."
+  },
+  {
+    "title": "Billing and Subscription Plans",
+    "content": "We offer three subscription plans: Free, Pro, and Enterprise. The Free plan includes 5 projects and 1GB storage. The Pro plan costs $19/month and includes unlimited projects and 50GB storage with priority support. The Enterprise plan is custom-priced and includes SSO, dedicated account management, and SLA guarantees. You can upgrade or downgrade your plan at any time from Settings > Billing. Refunds are available within 14 days of purchase."
+  },
+  {
+    "title": "Two-Factor Authentication (2FA)",
+    "content": "Two-factor authentication adds an extra layer of security to your account. To enable 2FA, go to Settings > Security > Two-Factor Authentication and click 'Enable'. You can use an authenticator app like Google Authenticator or Authy. Scan the QR code shown on screen, then enter the 6-digit code to confirm. Save your backup codes in a safe place. If you lose access to your authenticator app, you can use a backup code to log in."
+  },
+  {
+    "title": "File Upload and Storage",
+    "content": "You can upload files up to 100MB per file on the Free plan and up to 2GB per file on Pro and Enterprise plans. Supported file formats include PDF, DOCX, XLSX, PNG, JPG, MP4, and ZIP. To upload a file, click the Upload button in the dashboard or drag and drop files into the upload area. Files are stored securely with AES-256 encryption. You can share files with other users by generating a shareable link from the file context menu."
+  },
+  {
+    "title": "API Access and Authentication",
+    "content": "The REST API uses API key authentication. To generate an API key, go to Settings > API Keys and click 'Create New Key'. Store your key securely as it will not be shown again. Include the key in the Authorization header of every request as: Authorization: Bearer YOUR_API_KEY. Rate limits are 100 requests per minute for Free users and 1000 requests per minute for Pro users. API documentation is available at /api/docs."
+  },
+  {
+    "title": "Contacting Support",
+    "content": "You can reach our support team through multiple channels. Email support is available at support@example.com with a response time of 24-48 hours for Free users and 4 hours for Pro users. Live chat is available Monday to Friday, 9am to 6pm EST for Pro and Enterprise users. Enterprise customers have access to a dedicated account manager and 24/7 phone support. To submit a bug report, use the Help > Report a Bug option in the navigation menu and include screenshots if possible."
+  },
+  {
+    "title": "Data Export and Privacy",
+    "content": "You can export all your data at any time from Settings > Privacy > Export My Data. The export will be prepared as a ZIP file and emailed to your registered address within 24 hours. Exported data includes your profile, files, projects, and activity history in JSON and CSV formats. To delete your account and all associated data, go to Settings > Privacy > Delete Account. Account deletion is irreversible and data is permanently removed from our servers within 30 days, in accordance with GDPR."
+  },
+  {
+    "title": "Integrations and Third-Party Apps",
+    "content": "Our platform integrates with popular third-party services including Slack, Google Drive, Dropbox, GitHub, and Zapier. To connect an integration, go to Settings > Integrations and click the service you want to connect. You will be redirected to the service's authorization page. Once authorized, the integration will appear as active. You can disconnect any integration at any time. Note that revoking access does not delete data already synced. Webhooks are available on Pro and Enterprise plans."
+  },
+  {
+    "title": "Team Collaboration and Permissions",
+    "content": "Team workspaces allow multiple users to collaborate on shared projects. The workspace owner can invite members via email from Settings > Team > Invite Members. There are four permission levels: Owner, Admin, Editor, and Viewer. Owners can manage billing and delete the workspace. Admins can manage members and settings. Editors can create and modify content. Viewers can only read content. Permissions can be changed at any time from the Members page. Teams on the Free plan are limited to 3 members."
+  }
+]

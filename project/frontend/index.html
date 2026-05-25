@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RAG Assistant</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="logo">
+          <span class="logo-icon">◈</span>
+          <span class="logo-text">RAG Assistant</span>
+        </div>
+      </div>
+      <div class="sidebar-actions">
+        <button id="newChatBtn" class="btn-new-chat">
+          <span>＋</span> New Chat
+        </button>
+      </div>
+      <div class="sidebar-info">
+        <div class="info-card">
+          <div class="info-label">Knowledge Base</div>
+          <div class="info-value" id="statusChunks">Loading…</div>
+        </div>
+        <div class="info-card">
+          <div class="info-label">Provider</div>
+          <div class="info-value" id="statusProvider">—</div>
+        </div>
+        <div class="info-card">
+          <div class="info-label">Session</div>
+          <div class="info-value mono" id="statusSession">—</div>
+        </div>
+      </div>
+      <div class="sidebar-footer">
+        <div class="powered">Powered by RAG + LLM</div>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <main class="chat-area">
+      <div class="chat-header">
+        <button class="sidebar-toggle" id="sidebarToggle">☰</button>
+        <span class="chat-title">Chat</span>
+      </div>
+
+      <div class="messages" id="messages">
+        <div class="welcome">
+          <div class="welcome-icon">◈</div>
+          <h2>Hello! I'm your RAG Assistant.</h2>
+          <p>Ask me anything about your knowledge base. I retrieve relevant documents and generate grounded answers.</p>
+          <div class="suggestions">
+            <button class="suggestion-chip" onclick="sendSuggestion('How do I reset my password?')">Reset password</button>
+            <button class="suggestion-chip" onclick="sendSuggestion('What subscription plans are available?')">Subscription plans</button>
+            <button class="suggestion-chip" onclick="sendSuggestion('How do I enable two-factor authentication?')">Enable 2FA</button>
+            <button class="suggestion-chip" onclick="sendSuggestion('How can I contact support?')">Contact support</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="input-area">
+        <div class="input-wrapper">
+          <textarea
+            id="messageInput"
+            placeholder="Ask a question…"
+            rows="1"
+            autocomplete="off"
+          ></textarea>
+          <button id="sendBtn" class="send-btn" disabled>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="22" y1="2" x2="11" y2="13"/>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+            </svg>
+          </button>
+        </div>
+        <div class="input-meta" id="inputMeta"></div>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
